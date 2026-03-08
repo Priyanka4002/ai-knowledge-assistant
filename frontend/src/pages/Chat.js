@@ -22,28 +22,7 @@ const loadHistory = async () => {
   }
 };
 
-  {/*const askAI = async () => {
-
-    if (!question) return;
-
-    const userMessage = { role: "user", text: question };
-
-    setMessages([...messages, userMessage]);
-
-    const res = await axios.post(
-      "http://localhost:5000/api/ai/ask",
-      { question }
-    );
-
-    const aiMessage = {
-      role: "ai",
-      text: res.data.answer
-    };
-
-    setMessages(prev => [...prev, aiMessage]);
-
-    setQuestion("");
-  };*/}
+  
 
   const handleAskAI = async () => {
 
